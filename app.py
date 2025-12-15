@@ -8,7 +8,7 @@ CORS(app)
 # ---------------------------------------------------------
 # PASTE YOUR API KEY HERE
 # ---------------------------------------------------------
-API_KEY = "b4235dfb5dc47d2e160f55f70dc1206a35243bce7da74f93cea3b192be1f268e" 
+API_KEY = "" 
 
 @app.route('/api/search', methods=['GET'])
 def search_prices():
@@ -67,4 +67,5 @@ def search_prices():
         return jsonify({"error": str(e)}), 500
 
 if __name__ == '__main__':
+
     app.run(debug=True)
