@@ -1,0 +1,6 @@
+google-search-results
+flask
+flask_cors
+flask cors
+serpapi
+GoogleSearch
